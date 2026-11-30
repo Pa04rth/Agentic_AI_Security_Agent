@@ -1974,3 +1974,7 @@ https://openai.com/business/customer-stories/clay-plugins-openai
 https://simonwillison.net/2026/Nov/23/datasette-charts/
 https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/
 https://simonwillison.net/2026/Nov/28/datasette-charts-pie/
+https://www.semanticscholar.org/paper/4b52462d9ff2990af6a5c94f5a4d55587c18d405
+https://www.semanticscholar.org/paper/cb5b71a622aff47014d4f28a958679629a8b6363
+https://simonwillison.net/2026/Nov/29/lennys-podcast/
+https://simonwillison.net/2026/Nov/29/sqlite-utils/
