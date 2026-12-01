@@ -1978,3 +1978,12 @@ https://www.semanticscholar.org/paper/4b52462d9ff2990af6a5c94f5a4d55587c18d405
 https://www.semanticscholar.org/paper/cb5b71a622aff47014d4f28a958679629a8b6363
 https://simonwillison.net/2026/Nov/29/lennys-podcast/
 https://simonwillison.net/2026/Nov/29/sqlite-utils/
+https://www.semanticscholar.org/paper/0882c5f1f1b60a99c3b3708fe3c3acb751b4d12d
+https://www.semanticscholar.org/paper/f445cdf00ff50cf3017f42eba44844a09847f88d
+https://www.semanticscholar.org/paper/528bfc811a3b4213566134afe2c880f867be5065
+https://www.semanticscholar.org/paper/465471bb5bf1a945549d6291c2d23367966b4957
+https://www.semanticscholar.org/paper/edea07a00665e3531c0e3a25b41bc4ee135661f0
+https://www.semanticscholar.org/paper/cb29cf52f0f7d2e4324c68690a55b22890f2212d
+https://www.semanticscholar.org/paper/dd5325546e3b4c65b9706447b585f09bf0a183ba
+https://www.semanticscholar.org/paper/717d4cc5188e06791ef2043045e6e570ae764091
+https://simonwillison.net/2026/Nov/30/week-progress/
