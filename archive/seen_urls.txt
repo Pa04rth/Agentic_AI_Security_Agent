@@ -2023,3 +2023,14 @@ https://arxiv.org/abs/2612.02814
 https://arxiv.org/abs/2612.02821
 https://arxiv.org/abs/2612.02824
 https://arxiv.org/abs/2612.02832
+https://www.semanticscholar.org/paper/7f29bd50c7c9f165fc79ac17b3e9504646d2090d
+https://www.semanticscholar.org/paper/56d24aefc649fe659dd7970c3aac1bd070c50181
+https://www.semanticscholar.org/paper/00c3e0b19febce5d401c5955482e95dadaf184c0
+https://www.semanticscholar.org/paper/19b2be199c98a021d84bdb026f6419588deee2fc
+https://www.semanticscholar.org/paper/37665dd5ae7245f087d663785c17eef068578676
+https://www.semanticscholar.org/paper/cd73c6870a28d13f553356c61c877b6ee684b5b4
+https://www.semanticscholar.org/paper/1104d766527dead44a40532e8a89444d9cef5c65
+https://www.semanticscholar.org/paper/000f964393dafe113a8e66734d63b2a145844159
+https://www.semanticscholar.org/paper/f5e9e5bbe22f0263be1f1ce88c66978a2b927772
+https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/
+https://simonwillison.net/2026/Dec/3/datasette-graphql/
