@@ -2083,3 +2083,8 @@ https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/
 https://bair.berkeley.edu/blog/2026/12/05/fantasticml/
 https://openai.com/index/joint-statement-recent-advances-cryptography
 https://simonwillison.net/2026/Dec/5/lawrence-lessig/
+https://www.semanticscholar.org/paper/9be0dea0d6b892a2162490fb02712efaf10c0c87
+https://www.semanticscholar.org/paper/306a312c0bae22f30a406187ab18c5724cefb661
+https://www.semanticscholar.org/paper/01a5d0ed2300ec86aa82d0e56222932f200ad692
+https://www.semanticscholar.org/paper/4f63c5a89c7299a864c6c48aa1844fb0fe8c9437
+https://simonwillison.net/2026/Dec/6/datasette-apps/
