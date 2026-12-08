@@ -2088,3 +2088,13 @@ https://www.semanticscholar.org/paper/306a312c0bae22f30a406187ab18c5724cefb661
 https://www.semanticscholar.org/paper/01a5d0ed2300ec86aa82d0e56222932f200ad692
 https://www.semanticscholar.org/paper/4f63c5a89c7299a864c6c48aa1844fb0fe8c9437
 https://simonwillison.net/2026/Dec/6/datasette-apps/
+https://www.semanticscholar.org/paper/40461f48130479ad0812a78a36f279f0b3a7ed83
+https://www.semanticscholar.org/paper/ac27dd71af3ee93e1129482ceececbae7dd0d0e8
+https://www.semanticscholar.org/paper/764fc56883bf83392cac99a7b5a264ac9fe2cdc5
+https://www.semanticscholar.org/paper/908dad62c0e43d80e3e3cb3c0402f7c71c70499c
+https://www.semanticscholar.org/paper/f6e893b3e2ee7a62c2fe8a3b0e33920c3e596969
+https://www.semanticscholar.org/paper/ba995762283bcc0f7b449d664389e3fd4753e6f5
+https://www.semanticscholar.org/paper/afeeb8f5018eebb1a1d334b94dbbfc48d167efef
+https://www.semanticscholar.org/paper/02ad9f3fefe33cb9ca546591bec65dbdf7766c80
+https://simonwillison.net/2026/Dec/7/llm/
+https://simonwillison.net/2026/Dec/7/transcribe-2/
