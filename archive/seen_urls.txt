@@ -2098,3 +2098,15 @@ https://www.semanticscholar.org/paper/afeeb8f5018eebb1a1d334b94dbbfc48d167efef
 https://www.semanticscholar.org/paper/02ad9f3fefe33cb9ca546591bec65dbdf7766c80
 https://simonwillison.net/2026/Dec/7/llm/
 https://simonwillison.net/2026/Dec/7/transcribe-2/
+https://www.semanticscholar.org/paper/f537640c4e55d2a794a0af3ec60651f3820c702e
+https://www.semanticscholar.org/paper/6e50162ff04f315e49e722a61f24f9a9c8ced67d
+https://simonwillison.net/2026/Dec/9/datasette/
+https://arxiv.org/abs/2612.11742
+https://arxiv.org/abs/2612.11743
+https://arxiv.org/abs/2612.11744
+https://arxiv.org/abs/2612.11745
+https://arxiv.org/abs/2612.11747
+https://arxiv.org/abs/2612.11774
+https://arxiv.org/abs/2612.11784
+https://arxiv.org/abs/2612.11785
+https://arxiv.org/abs/2612.11786
