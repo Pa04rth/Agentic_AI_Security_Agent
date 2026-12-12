@@ -2148,3 +2148,9 @@ https://arxiv.org/abs/2612.15518
 https://arxiv.org/abs/2612.15525
 https://arxiv.org/abs/2612.15528
 https://arxiv.org/abs/2612.15573
+https://www.semanticscholar.org/paper/d8aca097ddc0062828948655d3a97e4204881582
+https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/
+https://simonwillison.net/2026/Dec/11/gpt-63-astra/
+https://simonwillison.net/2026/Dec/11/datasette-graphql/
+https://openai.com/index/introducing-gpt-6-3-astra
+https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/
