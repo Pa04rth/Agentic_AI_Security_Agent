@@ -2186,3 +2186,7 @@ https://simonwillison.net/2026/Dec/7/llm-ui-smells/
 https://simonwillison.net/2026/Dec/7/datasette-release-notes/
 https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/
 https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/
+https://www.semanticscholar.org/paper/1f62430a8e1687bad23611c6ddc26dd62934f070
+https://www.semanticscholar.org/paper/8c1ae7ea9f9a3b9fe1cb7d42c34b4bc377f3a7de
+https://simonwillison.net/2026/Dec/13/shot-scraper-video/
+https://simonwillison.net/2026/Dec/13/astra-is-a-beast/
