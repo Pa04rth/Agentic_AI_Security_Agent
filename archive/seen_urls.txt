@@ -2190,3 +2190,15 @@ https://www.semanticscholar.org/paper/1f62430a8e1687bad23611c6ddc26dd62934f070
 https://www.semanticscholar.org/paper/8c1ae7ea9f9a3b9fe1cb7d42c34b4bc377f3a7de
 https://simonwillison.net/2026/Dec/13/shot-scraper-video/
 https://simonwillison.net/2026/Dec/13/astra-is-a-beast/
+https://www.semanticscholar.org/paper/383c598625110e0a4c60da4db10a838ef822fbcf
+https://www.semanticscholar.org/paper/12c404768dc2448aac428130a613f5ac5b2a5572
+https://openai.com/index/enterprise-ai-in-2027
+https://arxiv.org/abs/2401.10582
+https://arxiv.org/abs/2401.10586
+https://arxiv.org/abs/2410.01107
+https://arxiv.org/abs/2501.11052
+https://arxiv.org/abs/2603.23269
+https://arxiv.org/abs/2604.08630
+https://arxiv.org/abs/2601.02444
+https://arxiv.org/abs/2603.01520
+https://simonwillison.net/2026/Dec/14/refactoring-tables/
