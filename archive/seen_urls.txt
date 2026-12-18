@@ -2229,3 +2229,14 @@ https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/
 https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/
 https://simonwillison.net/2026/Dec/16/sighting-420517649/
 https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/
+https://www.semanticscholar.org/paper/b2671b19aaa39edb8a8ccaa1339c6d1c92a9c166
+https://simonwillison.net/2026/Dec/18/gilad-edelman/
+https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/
+https://simonwillison.net/2026/Dec/17/datasette-paper/
+https://openai.com/index/global-post-election-report
+https://arxiv.org/abs/2612.25259
+https://arxiv.org/abs/2612.25428
+https://arxiv.org/abs/2612.25438
+https://arxiv.org/abs/2612.25443
+https://arxiv.org/abs/2612.25450
+https://arxiv.org/abs/2612.25461
