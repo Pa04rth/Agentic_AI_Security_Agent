@@ -2240,3 +2240,15 @@ https://arxiv.org/abs/2612.25438
 https://arxiv.org/abs/2612.25443
 https://arxiv.org/abs/2612.25450
 https://arxiv.org/abs/2612.25461
+https://www.semanticscholar.org/paper/11155af5ccd1889277f4269f6bb349a7633554f4
+https://www.semanticscholar.org/paper/5483b66f0e941be3e3382a97961773551d5ae563
+https://simonwillison.net/2026/Dec/18/search-open-data-portals/
+https://simonwillison.net/2026/Dec/18/datasette-import-from-url/
+https://simonwillison.net/2026/Dec/18/datasette-open-data-search/
+https://simonwillison.net/2026/Dec/18/ijson-pyodide/
+https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/
+https://openai.com/index/human-oversight-of-ai-research
+https://simonwillison.net/2026/Dec/18/hang-xu/
+https://openai.com/index/how-we-built-intelligent-ui
+https://openai.com/index/introducing-gpt-live-1-2
+https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/
