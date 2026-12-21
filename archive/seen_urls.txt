@@ -2264,3 +2264,13 @@ https://openai.com/business/customer-stories/perfectted
 https://openai.com/business/customer-stories/brex-daybreak-security-reviews
 https://simonwillison.net/2026/Dec/19/datasette-io/
 https://simonwillison.net/2026/Dec/19/maciej-ceglowski/
+https://www.semanticscholar.org/paper/8505e78ef008f6313d3cab755183dbecdd0c4b6a
+https://www.semanticscholar.org/paper/0bf3a1867f7245b8a702093901c66b08b518eafc
+https://www.semanticscholar.org/paper/ab15463babf98fffc6f683fe2026de0725b5e1a9
+https://www.semanticscholar.org/paper/c86a70ff639707e647da3a429fe8e1e5c04415f5
+https://www.semanticscholar.org/paper/8acdc5c7cb5913dab1ceed71c4750838f5cd8cca
+https://www.semanticscholar.org/paper/f5e7e22036c3fe7d6660eee90642f716c3b303f5
+https://www.semanticscholar.org/paper/9147968e5817eb6e36863a6941d5dd8ac221fd49
+https://www.semanticscholar.org/paper/ffaa66e698655d4b2dee1ab61448d5cc1a743a63
+https://www.semanticscholar.org/paper/4a111f7a3b56d0468f13104999844885157ef17d
+https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/
