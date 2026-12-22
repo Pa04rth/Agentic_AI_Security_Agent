@@ -2274,3 +2274,16 @@ https://www.semanticscholar.org/paper/9147968e5817eb6e36863a6941d5dd8ac221fd49
 https://www.semanticscholar.org/paper/ffaa66e698655d4b2dee1ab61448d5cc1a743a63
 https://www.semanticscholar.org/paper/4a111f7a3b56d0468f13104999844885157ef17d
 https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/
+https://www.semanticscholar.org/paper/ef9850f2e658306105c90b22017fa2ad5a7b4149
+https://www.semanticscholar.org/paper/746b96ee17e329f1085a047116c05e12eaa3925a
+https://www.semanticscholar.org/paper/06b9ad0b52d23231f650be0aeb0b17cc52c8a74b
+https://simonwillison.net/2026/Dec/21/artificial-analysis/
+https://simonwillison.net/2026/Dec/21/claude-5-6/
+https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/
+https://bair.berkeley.edu/blog/2026/12/21/population-serving/
+https://simonwillison.net/2026/Dec/21/datasette-files/
+https://openai.com/index/voyager
+https://openai.com/index/gpt-ada-physics
+https://openai.com/index/next-generation-game-development
+https://arxiv.org/abs/2612.29567
+https://arxiv.org/abs/2612.29571
