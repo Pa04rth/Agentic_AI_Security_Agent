@@ -2305,3 +2305,15 @@ https://openai.com/index/openai-safety-cases-update
 https://arxiv.org/abs/2612.31549
 https://arxiv.org/abs/2612.31572
 https://arxiv.org/abs/2612.31590
+https://www.semanticscholar.org/paper/db6ca4fe83e22a1a3a95761e62fe072460ee6d1c
+https://www.semanticscholar.org/paper/880c3817d18399c257b89d8de7669615c92ef9f2
+https://www.semanticscholar.org/paper/87f706b2289d83e01e4f94c662b926010d99edf8
+https://www.semanticscholar.org/paper/6b870f543c1021ac72b98987b660e65a09f5516c
+https://www.semanticscholar.org/paper/5aacf780ec16a29bdbe283a14f5a9e6b7e1f292d
+https://www.semanticscholar.org/paper/ae16c93bf3a33c43e8f57293530069e77c89bcaa
+https://www.semanticscholar.org/paper/2a9e7a76cfb42d1d6e47aa721833f460570712c4
+https://www.semanticscholar.org/paper/1d07e5b6f978cf69c0186f3d5f434fa92d471e46
+https://www.semanticscholar.org/paper/b6948a9e8b3eec5a56a80c69727154fcd7ececce
+https://www.semanticscholar.org/paper/46aa99ae2fcbe2437f7469d9d45d05450e219080
+https://simonwillison.net/2026/Dec/23/datasette-edit/
+https://simonwillison.net/2026/Dec/23/boris-cherny/
