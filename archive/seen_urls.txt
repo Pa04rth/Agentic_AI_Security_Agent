@@ -2335,3 +2335,13 @@ https://arxiv.org/abs/2612.38046
 https://arxiv.org/abs/2612.38059
 https://arxiv.org/abs/2612.38071
 https://arxiv.org/abs/2612.38101
+https://www.semanticscholar.org/paper/e5666c23cabb1376607a8e618f954ddc8df49f10
+https://www.semanticscholar.org/paper/993159b86a19ad1310423f35918adfab30b6c10e
+https://www.semanticscholar.org/paper/e93a31f4d5e4f168c9837ccf6c7835a59bb4e7e7
+https://www.semanticscholar.org/paper/31ba8551422570f16e0c60fc3f7ac7cdcbbd99d3
+https://www.semanticscholar.org/paper/19a45c70463edc755d54f3d5343e44cd571fe226
+https://www.semanticscholar.org/paper/521120e989fb89d7cc0fec1a543701752feec31f
+https://www.semanticscholar.org/paper/3257a72f5cc9f9e35a179b28229045e8cb3c231c
+https://www.semanticscholar.org/paper/165921d2aa4f1d110d25d488ea8b205d134b16e6
+https://simonwillison.net/2026/Dec/25/pelican-brass-band/
+https://simonwillison.net/2026/Dec/25/building-datasette-plugins/
