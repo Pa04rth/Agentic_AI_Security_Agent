@@ -2395,3 +2395,16 @@ https://arxiv.org/abs/2612.39947
 https://arxiv.org/abs/2612.39960
 https://arxiv.org/abs/2612.39962
 https://arxiv.org/abs/2612.39972
+https://www.semanticscholar.org/paper/59d72bc671f0a83e1cd6ae72a54a2543b9cd3106
+https://www.semanticscholar.org/paper/5f4efbe3aae1d8f44ceab1da257ae685d6beb00b
+https://www.semanticscholar.org/paper/3e1d812a1ef4b02b7d60020cc8aaa596d28373da
+https://www.semanticscholar.org/paper/ed92a7be6b2acc36baf0ed43454a97dbade0c893
+https://www.semanticscholar.org/paper/b438a496045feccd1c028f1ce034062636a1ee04
+https://www.semanticscholar.org/paper/db256d018825b8385fa995265461eb5224ca0cfe
+https://www.semanticscholar.org/paper/370d77bb6bb79c62a748d1f86513de4f7a6fd3e4
+https://www.semanticscholar.org/paper/36e87fcc7289e03f5a306e4bb95830e45b82ccd3
+https://www.semanticscholar.org/paper/a2e3806bf53d36516ce40a1ffb104f8c2248dfd8
+https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/
+https://simonwillison.net/2026/Dec/27/git-repos-static/
+https://simonwillison.net/2026/Dec/27/endings-and-beginnings/
+https://simonwillison.net/2026/Dec/27/hn-51072289/
