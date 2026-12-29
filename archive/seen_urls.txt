@@ -2408,3 +2408,12 @@ https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/
 https://simonwillison.net/2026/Dec/27/git-repos-static/
 https://simonwillison.net/2026/Dec/27/endings-and-beginnings/
 https://simonwillison.net/2026/Dec/27/hn-51072289/
+https://www.semanticscholar.org/paper/4afa0a6821ab25f18a9e69f2e872dd4544f96a0a
+https://www.semanticscholar.org/paper/2ec5a5d455981fc7c5f93017d60d4ace54e0bc53
+https://www.semanticscholar.org/paper/8270d7b225fdd38cc83240ca88087ab294210bd0
+https://www.semanticscholar.org/paper/ba3bb532ff73bf8f9351f282aaaf05f7bf18e471
+https://www.semanticscholar.org/paper/97a5fb3512be8dfd9c8a32f4c556ad9db6030288
+https://www.semanticscholar.org/paper/8af6009a8d55d456213f6819567eb3ace39dd176
+https://www.semanticscholar.org/paper/968ea1c7f681592ce6b0830eac0b7fda8db71792
+https://www.semanticscholar.org/paper/1ab386db38eb0c28f7c2ee7a110e18bbdd84995c
+https://www.semanticscholar.org/paper/12407be490a4e4633da7f25a93af000be573a288
