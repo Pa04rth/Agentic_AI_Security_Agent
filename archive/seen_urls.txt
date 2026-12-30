@@ -2417,3 +2417,12 @@ https://www.semanticscholar.org/paper/8af6009a8d55d456213f6819567eb3ace39dd176
 https://www.semanticscholar.org/paper/968ea1c7f681592ce6b0830eac0b7fda8db71792
 https://www.semanticscholar.org/paper/1ab386db38eb0c28f7c2ee7a110e18bbdd84995c
 https://www.semanticscholar.org/paper/12407be490a4e4633da7f25a93af000be573a288
+https://www.semanticscholar.org/paper/4329ac5ac885b9bfe6510d98cfbde77806f6e82e
+https://www.semanticscholar.org/paper/a8c3fd9cdffe9660d4b38765e81ba8bc7fd47f96
+https://www.semanticscholar.org/paper/4c1a51f7b4d97e93564e3a4728dc6ad2bd28e4b6
+https://www.semanticscholar.org/paper/0eb03736efebc369c87ee53a19efdc0e730da6f8
+https://www.semanticscholar.org/paper/830cb22483595ec0421398af195842d788e4ea6e
+https://www.semanticscholar.org/paper/514b9977bdb57f6e9586461f36fcf6467a775b3c
+https://simonwillison.net/2026/Dec/30/jarvis/
+https://simonwillison.net/2026/Dec/30/amos-wenger/
+https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/
