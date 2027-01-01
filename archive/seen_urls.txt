@@ -2446,3 +2446,15 @@ https://arxiv.org/abs/2612.42382
 https://arxiv.org/abs/2612.42439
 https://arxiv.org/abs/2612.42458
 https://arxiv.org/abs/2612.42461
+https://www.semanticscholar.org/paper/acaa82663271d83cd922ea976acdeab305533f14
+https://www.semanticscholar.org/paper/996f5d92e6c6a6b88a98657e7a664bcc29cb5c14
+https://www.semanticscholar.org/paper/d1fc5a7e188421c91a77a86b3ba7ae27d46a83a9
+https://www.semanticscholar.org/paper/560fc5db493c20f788c7d0a80e0e3a5c1ca1b200
+https://www.semanticscholar.org/paper/b02a3849d5482d9933468225713ed0c2a4ddc9e2
+https://www.semanticscholar.org/paper/2aa5f446ed125f17f0fe08827fa7a13f07ef482b
+https://www.semanticscholar.org/paper/dd78cb0e63d3821713db3b4a347984eb3c1c157e
+https://www.semanticscholar.org/paper/7444c7eceba6bbedddbe278c97ce1b75ae2a05de
+https://www.semanticscholar.org/paper/cbada7878ccb15ae470fefec6988c7ec310e0f5a
+https://simonwillison.net/2027/Jan/1/ben-collins/
+https://simonwillison.net/2026/Dec/31/unkernel/
+https://simonwillison.net/2026/Dec/31/grok-5-river-1/
