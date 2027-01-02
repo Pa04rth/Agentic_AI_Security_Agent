@@ -2458,3 +2458,12 @@ https://www.semanticscholar.org/paper/cbada7878ccb15ae470fefec6988c7ec310e0f5a
 https://simonwillison.net/2027/Jan/1/ben-collins/
 https://simonwillison.net/2026/Dec/31/unkernel/
 https://simonwillison.net/2026/Dec/31/grok-5-river-1/
+https://www.semanticscholar.org/paper/2402e1157a497b1b8df37c587e79abd2122a22c0
+https://www.semanticscholar.org/paper/6eb842dc1959e8d0e481725e65cefaa39f423432
+https://www.semanticscholar.org/paper/a46ea48b846f50e05267291cd881e9363baaf3c0
+https://www.semanticscholar.org/paper/7477bccbe3683c49a9d6c50f901569d87ca07ce5
+https://www.semanticscholar.org/paper/e05795cdb5b0c11e72016c79122777c5b3a7ed48
+https://www.semanticscholar.org/paper/4d5d951742d101e78646269a45f2573a597d54d6
+https://www.semanticscholar.org/paper/9ddcbbff1e23b7f995fc363ad5123091f8866748
+https://www.semanticscholar.org/paper/46a4e8c7d5fb84288c067c9ee769273a591226f2
+https://simonwillison.net/2027/Jan/1/2026-in-llms/
